@@ -150,3 +150,8 @@ media/
 
 sent_emails/
 
+
+# Generated assets and unused course directories
+static/
+static-dev/
+html/
